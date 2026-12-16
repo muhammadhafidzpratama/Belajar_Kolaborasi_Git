@@ -3,8 +3,13 @@ print ("Program Biodata Sederhana Dengan Python", str(1 + 1 + 1))
 print ("=======================================")
  
 nama = "Muhammad Hafidz Pratama"
+<<<<<<< HEAD
 hobi = "Gaming, meneliti, belajar, nonton\n                              skill programming"
 alamat = "Malangan I No. 45 RT 003 RW 001 Tidar Magelang 56125"
+=======
+hobi = "Gaming \n                              skill programming"
+alamat = "Kiringan I No. 45 RT 003 RW 001 Tidar Magelang 56125"
+>>>>>>> d554516 (Tambah file biodata_hafidz.py pada branch development)
 Kota = "magelang"
 Propinsi = "Jawa Tengah"
 
